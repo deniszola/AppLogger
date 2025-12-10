@@ -12,10 +12,19 @@
     <PackageIcon>icon.png</PackageIcon>
     <PackageTags>logger,logging,log</PackageTags>
     <PackageReleaseNotes>Initial release.</PackageReleaseNotes>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/deniszola/AppLogger</RepositoryUrl>
   </PropertyGroup>
 
   <ItemGroup>
-    <None Update="images\icon.png">
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="icon.png">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
     </None>

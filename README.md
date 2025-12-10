@@ -1,1 +1,3 @@
-# AppLogger
+# AppLoggerDZ
+
+Application logging utility.
